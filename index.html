@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TURBOKITH GAMING</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">
+                <i data-lucide="zap" class="logo-icon"></i>
+                <span>TURBO<span class="highlight">KITH</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#videos">Videos</a>
+                <a href="#socials">Socials</a>
+                <button onclick="openConfig()" class="btn-settings" title="Settings"
+                    style="background:none; border:none; color:var(--text-secondary); cursor:pointer;"><i
+                        data-lucide="settings"></i></button>
+            </div>
+            <a href="https://www.youtube.com/@TURBOKITH-j7n" target="_blank" class="btn-subscribe">
+                <i data-lucide="youtube"></i> Subscribe
+            </a>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="TURBOKITH GAMING">TURBOKITH GAMING</h1>
+                <p>Level Up Your Gameplay. Watch the latest streams and uploads.</p>
+                <div class="hero-buttons">
+                    <a href="#videos" class="btn-primary">Latest Videos</a>
+                    <a href="https://www.tiktok.com/@whitemousegaming" target="_blank" class="btn-secondary">
+                        <i data-lucide="music-2"></i> TikTok
+                    </a>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </section>
+
+        <!-- Main Content Grid -->
+        <div class="main-content">
+            <!-- Latest Videos Section -->
+            <section id="videos" class="videos-section">
+                <div class="section-header">
+                    <h2><i data-lucide="play-circle"></i> Latest Uploads</h2>
+                    <div class="live-indicator">
+                        <span class="dot"></span> Live Updates
+                    </div>
+                </div>
+
+                <!-- Videos Container -->
+                <div id="video-grid" class="video-grid">
+                    <!-- Loading State -->
+                    <div class="loading-state">
+                        <div class="spinner"></div>
+                        <p>Loading latest videos from YouTube...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sidebar / TikTok Section -->
+            <aside id="socials" class="sidebar">
+                <div class="sidebar-card tiktok-card">
+                    <div class="card-header">
+                        <h3><i data-lucide="music-2"></i> TikTok Highlights</h3>
+                    </div>
+                    <div class="tiktok-embed-container">
+                        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@whitemousegaming"
+                            data-unique-id="whitemousegaming" data-embed-type="creator"
+                            style="max-width: 780px; min-width: 288px;">
+                            <section> <a target="_blank"
+                                    href="https://www.tiktok.com/@whitemousegaming?refer=embed">@whitemousegaming</a>
+                            </section>
+                        </blockquote>
+                        <script async src="https://www.tiktok.com/embed.js"></script>
+                    </div>
+                    <a href="https://www.tiktok.com/@whitemousegaming" target="_blank" class="btn-tiktok-follow">Follow
+                        on TikTok</a>
+                </div>
+
+                <div class="sidebar-card youtube-card">
+                    <div class="card-header">
+                        <h3><i data-lucide="youtube"></i> Channel Stats</h3>
+                    </div>
+                    <div class="stat-item">
+                        <span>Status</span>
+                        <span class="status-online">Active</span>
+                    </div>
+                    <a href="https://www.youtube.com/@TURBOKITH-j7n" target="_blank" class="btn-youtube-visit">Visit
+                        Channel</a>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 TURBOKITH GAMING. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.youtube.com/@TURBOKITH-j7n"><i data-lucide="youtube"></i></a>
+                <a href="https://www.tiktok.com/@whitemousegaming"><i data-lucide="music-2"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Configuration Modal (Hidden by default, used if ID is missing) -->
+    <div id="config-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Setup Required</h2>
+            <p>Please enter your YouTube Channel ID to fetch videos automatically.</p>
+            <p class="small-text">Hint: It starts with "UC..."</p>
+            <input type="text" id="channel-id-input" placeholder="UCxxxxxxxxxxxxxxxxxxxxxxx">
+            <button id="save-config-btn">Save & Load</button>
+            <button id="close-modal-btn" class="text-btn">Use Demo Mode</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
