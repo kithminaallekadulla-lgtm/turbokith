@@ -12,6 +12,7 @@
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="config.js"></script>
 </head>
 
 <body>
@@ -26,9 +27,6 @@
                 <a href="#home" class="active">Home</a>
                 <a href="#videos">Videos</a>
                 <a href="#socials">Socials</a>
-                <button onclick="openConfig()" class="btn-settings" title="Settings"
-                    style="background:none; border:none; color:var(--text-secondary); cursor:pointer;"><i
-                        data-lucide="settings"></i></button>
             </div>
             <a href="https://www.youtube.com/@TURBOKITH-j7n" target="_blank" class="btn-subscribe">
                 <i data-lucide="youtube"></i> Subscribe
@@ -115,16 +113,6 @@
     </div>
 
     <!-- Configuration Modal (Hidden by default, used if ID is missing) -->
-    <div id="config-modal" class="modal hidden">
-        <div class="modal-content">
-            <h2>Setup Required</h2>
-            <p>Please enter your YouTube Channel ID to fetch videos automatically.</p>
-            <p class="small-text">Hint: It starts with "UC..."</p>
-            <input type="text" id="channel-id-input" placeholder="UCxxxxxxxxxxxxxxxxxxxxxxx">
-            <button id="save-config-btn">Save & Load</button>
-            <button id="close-modal-btn" class="text-btn">Use Demo Mode</button>
-        </div>
-    </div>
 
     <script src="script.js"></script>
     <script>
